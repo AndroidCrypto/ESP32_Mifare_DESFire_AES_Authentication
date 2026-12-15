@@ -1,6 +1,6 @@
 # ESP32 Mifare DESFire AES Authentication
 
-This repository accompanies the article **Mastering AES Authentication on Mifare DESFire EVx NFC Cards with an ESP32** published on Medium: `<soon>`
+This repository accompanies the article **Mastering AES Authentication on Mifare DESFire EVx NFC Cards with an ESP32** published on Medium: https://medium.com/@androidcrypto/mastering-aes-authentication-on-mifare-desfire-evx-nfc-cards-with-an-esp32-79757e18031e?sharedUserId=androidcrypto
 
 The full tutorial is also available directly in this repository as a [Markdown Version](Mifare_DESFire_EVx_AES_Authentication_Tutorial_EN.md).
 
